@@ -1,3 +1,5 @@
 ## Monday (17/06/2024)
 
-Today I worked on my delete button. My first idea was to have a delete button on the main page where the  
+Today I worked on my delete button. My first idea was to have a delete button on the main Todo list page next to the edit button but I couldn't have the id data on the button which would be used to find the correct task in the database. Instead of this, I decided to move my delete button to the edit page where the id would already be in the url to the site, this way I was able to grab the id for the line of code which deleted the task in the database but I was also having a problem with the line that deleted it as I wrote it wrong. In the afternoon I talked to my client about this problem and also the location of the delete button and he said he prefered the button to be in the edit page because of acceidently pressing the button in the todo page would delete the task so there is some security now to prevent this.
+
+##
