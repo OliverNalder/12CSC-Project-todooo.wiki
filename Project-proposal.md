@@ -3,13 +3,13 @@ I am developing a task management web application designed to help users efficie
 The purpose of this application is to provide users with a streamlined and user-friendly platform for managing their daily tasks and responsibilities. It aims to enhance productivity by offering intuitive tools for organising tasks, setting priorities, and monitoring progress. The application also helps users maintain a clean task list by archiving completed tasks, allowing them to focus on ongoing work.
 The target users for this application are individuals who seek an organised and efficient way to manage their tasks. This includes students, professionals, and anyone needing to keep track of multiple tasks or projects. The application is especially beneficial for users who prefer a simple, straightforward interface without unnecessary complexity.
 
-What is its purpose?
+# What is its purpose?
 The purpose of this application is to provide users with a streamlined and user-friendly platform for managing their daily tasks and responsibilities. It aims to enhance productivity by offering intuitive tools for organising tasks, setting priorities, and monitoring progress. The application also helps users maintain a clean task list by archiving completed tasks, allowing them to focus on ongoing work.
 
-Who are my target users?
+# Who are my target users?
 The target users for this application are individuals who seek an organised and efficient way to manage their tasks. This includes students, professionals, and anyone needing to keep track of multiple tasks or projects. The application is especially beneficial for users who prefer a simple, straightforward interface without unnecessary complexity.
 
-What are the requirements of my outcome? 
+# What are the requirements of my outcome? 
 User Authentication: Secure login and signup features with password encryption (using bcrypt) to protect user data.
 Task Management: Ability to create, edit, delete, and view tasks, with fields for task description, priority, due date, and progress.
 Sorting and Filtering: Options to sort tasks by name, priority, or due date, and filter by status (active or archived).
@@ -18,14 +18,17 @@ User-Friendly Interface: A clean, intuitive layout that is easy to navigate, wit
 Responsive Design: Compatibility with various devices, ensuring accessibility on desktops, tablets, and smartphones  
 
 
-*What implications are relevant to my outcome, and why?
+# What implications are relevant to my outcome, and why?
 Data Security: Ensuring the security and confidentiality of user data, particularly during authentication and data storage, is crucial. This includes implementing secure encryption practices and protecting against potential breaches.
 
-Usability: The application must be easy to use and accessible to a wide range of users, including those with limited technical skills. A focus on user experience is essential to ensure that the application is intuitive and meets user needs.
+## Usability: 
+The application must be easy to use and accessible to a wide range of users, including those with limited technical skills. A focus on user experience is essential to ensure that the application is intuitive and meets user needs.
 
-Scalability: As the number of users and tasks grows, the application must be able to handle increased data loads without compromising performance. This requires efficient database management and optimised code.
+## Scalability: 
+As the number of users and tasks grows, the application must be able to handle increased data loads without compromising performance. This requires efficient database management and optimised code.
 
-Accessibility: Ensuring that the application is accessible to all users, including those with disabilities, is important. This includes adhering to web accessibility standards and providing features like keyboard navigation and screen reader compatibility.
+##Accessibility: 
+Ensuring that the application is accessible to all users, including those with disabilities, is important. This includes adhering to web accessibility standards and providing features like keyboard navigation and screen reader compatibility.
 
 *What project management and version control tools will I be using?
 For project management and version control, I am using GitHub and GitHub Desktop. These tools facilitate efficient version control, allowing for the management of different branches during development stages. GitHub provides a platform for tracking changes, collaborating on code, and maintaining a comprehensive history of the project's evolution.
