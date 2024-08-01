@@ -64,5 +64,5 @@ Sorting and Filtering
    User Testing and Iterative Improvements
 
 ### Deployment and Maintenance
-   Hosting Setup
+   Hosting Setup <br>
    Ongoing Updates and Bug Fixes
