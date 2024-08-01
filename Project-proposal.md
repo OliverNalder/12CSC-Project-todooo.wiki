@@ -21,25 +21,25 @@ Responsive Design: Compatibility with various devices, ensuring accessibility on
 # What implications are relevant to my outcome, and why?
 Data Security: Ensuring the security and confidentiality of user data, particularly during authentication and data storage, is crucial. This includes implementing secure encryption practices and protecting against potential breaches.
 
-## Usability: 
+### Usability: 
 The application must be easy to use and accessible to a wide range of users, including those with limited technical skills. A focus on user experience is essential to ensure that the application is intuitive and meets user needs.
 
-## Scalability: 
+### Scalability: 
 As the number of users and tasks grows, the application must be able to handle increased data loads without compromising performance. This requires efficient database management and optimised code.
 
-##Accessibility: 
+### Accessibility: 
 Ensuring that the application is accessible to all users, including those with disabilities, is important. This includes adhering to web accessibility standards and providing features like keyboard navigation and screen reader compatibility.
 
-*What project management and version control tools will I be using?
+# What project management and version control tools will I be using?
 For project management and version control, I am using GitHub and GitHub Desktop. These tools facilitate efficient version control, allowing for the management of different branches during development stages. GitHub provides a platform for tracking changes, collaborating on code, and maintaining a comprehensive history of the project's evolution.
 
-Decomposed list of the components of my project:
-User Authentication
+# Decomposed list of the components of my project:
+### User Authentication
    Signup and Login
    Password Encryption
    User Session Management
 
-Task Management
+### Task Management
    Task Creation, Editing, and Deletion
    Task Fields: Description, Priority, Due Date
 
@@ -47,22 +47,22 @@ Sorting and Filtering
    Sorting Options: Name, Priority, Due Date
    Filtering by Status: Active, Archived
 
-Progress Tracking
+### Progress Tracking
    Progress Bar Integration
    Automatic Archival of Completed Tasks
 
-User Interface Design
+### User Interface Design
    Layout and Navigation
    Responsive Design Considerations
 
-Backend and Database Management
+### Backend and Database Management
    SQLite Database Configuration
    Data Handling and Storage Optimisation
 
-Testing and User Feedback
+### Testing and User Feedback
    Unit and Integration Testing
    User Testing and Iterative Improvements
 
-Deployment and Maintenance
+### Deployment and Maintenance
    Hosting Setup
    Ongoing Updates and Bug Fixes
