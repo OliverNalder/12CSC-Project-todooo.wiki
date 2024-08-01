@@ -35,32 +35,32 @@ For project management and version control, I am using GitHub and GitHub Desktop
 
 # Decomposed list of the components of my project:
 ### User Authentication
-   Signup and Login
-   Password Encryption
+   Signup and Login <br>
+   Password Encryption <br>
    User Session Management
 
 ### Task Management
-   Task Creation, Editing, and Deletion
+   Task Creation, Editing, and Deletion <br>
    Task Fields: Description, Priority, Due Date
 
 Sorting and Filtering
-   Sorting Options: Name, Priority, Due Date
+   Sorting Options: Name, Priority, Due Date <br>
    Filtering by Status: Active, Archived
 
 ### Progress Tracking
-   Progress Bar Integration
+   Progress Bar Integration <br>
    Automatic Archival of Completed Tasks
 
 ### User Interface Design
-   Layout and Navigation
+   Layout and Navigation <br>
    Responsive Design Considerations
 
 ### Backend and Database Management
-   SQLite Database Configuration
+   SQLite Database Configuration <br>
    Data Handling and Storage Optimisation
 
 ### Testing and User Feedback
-   Unit and Integration Testing
+   Unit and Integration Testing <br>
    User Testing and Iterative Improvements
 
 ### Deployment and Maintenance
