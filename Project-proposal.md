@@ -1,13 +1,65 @@
 # What am I making?
-I am making a To-do list program to be run on a website, overseen by my client, my Dad - Mark Nalder, who will give me instructions for the functionality and aesthetics for my website.
+I am developing a task management web application designed to help users efficiently organise, track, and complete their tasks. The application features user authentication, task sorting and filtering, progress tracking with visual indicators, and an archival system for completed tasks.
+The purpose of this application is to provide users with a streamlined and user-friendly platform for managing their daily tasks and responsibilities. It aims to enhance productivity by offering intuitive tools for organising tasks, setting priorities, and monitoring progress. The application also helps users maintain a clean task list by archiving completed tasks, allowing them to focus on ongoing work.
+The target users for this application are individuals who seek an organised and efficient way to manage their tasks. This includes students, professionals, and anyone needing to keep track of multiple tasks or projects. The application is especially beneficial for users who prefer a simple, straightforward interface without unnecessary complexity.
 
-# What is its purpose?
-The purpose of the website is to be able to create, edit, and track tasks with an integrated date due system as well as an account based system. With an account based system there must be a login and sign up page.
+What is its purpose?
+The purpose of this application is to provide users with a streamlined and user-friendly platform for managing their daily tasks and responsibilities. It aims to enhance productivity by offering intuitive tools for organising tasks, setting priorities, and monitoring progress. The application also helps users maintain a clean task list by archiving completed tasks, allowing them to focus on ongoing work.
 
-# Who are my target users?
-My targets users for this website is teenagers and adults who want to use an online To-do list.
+Who are my target users?
+The target users for this application are individuals who seek an organised and efficient way to manage their tasks. This includes students, professionals, and anyone needing to keep track of multiple tasks or projects. The application is especially beneficial for users who prefer a simple, straightforward interface without unnecessary complexity.
 
-# What are the requirements of my outcome?
-The requirements to meet the desired outcome are as followed: A main page with buttons leading to a login/sign-up page, the main To-Do list, and a help page. In the main To-Do list page, there will be the following features: a way or sorting the list into different orders - including a priority based system, an edit button beside each item, a new item button, a slider on each item for the progress on said item, an achieves button that sends the user to a page with previously used items in. Things I might implement near the end if I have enough time is a forgot password page which would require an email from the user and the programs sends a confirmation email to the user, another could be a reminder system using the users email again.
+What are the requirements of my outcome? 
+User Authentication: Secure login and signup features with password encryption (using bcrypt) to protect user data.
+Task Management: Ability to create, edit, delete, and view tasks, with fields for task description, priority, due date, and progress.
+Sorting and Filtering: Options to sort tasks by name, priority, or due date, and filter by status (active or archived).
+Progress Tracking: Visual progress bars to represent task completion, automatically archiving tasks when they reach 100% completion.
+User-Friendly Interface: A clean, intuitive layout that is easy to navigate, with clear indications of task statuses and actions available. 
+Responsive Design: Compatibility with various devices, ensuring accessibility on desktops, tablets, and smartphones  
+
 
 *What implications are relevant to my outcome, and why?
+Data Security: Ensuring the security and confidentiality of user data, particularly during authentication and data storage, is crucial. This includes implementing secure encryption practices and protecting against potential breaches.
+
+Usability: The application must be easy to use and accessible to a wide range of users, including those with limited technical skills. A focus on user experience is essential to ensure that the application is intuitive and meets user needs.
+
+Scalability: As the number of users and tasks grows, the application must be able to handle increased data loads without compromising performance. This requires efficient database management and optimised code.
+
+Accessibility: Ensuring that the application is accessible to all users, including those with disabilities, is important. This includes adhering to web accessibility standards and providing features like keyboard navigation and screen reader compatibility.
+
+*What project management and version control tools will I be using?
+For project management and version control, I am using GitHub and GitHub Desktop. These tools facilitate efficient version control, allowing for the management of different branches during development stages. GitHub provides a platform for tracking changes, collaborating on code, and maintaining a comprehensive history of the project's evolution.
+
+Decomposed list of the components of my project:
+User Authentication
+   Signup and Login
+   Password Encryption
+   User Session Management
+
+Task Management
+   Task Creation, Editing, and Deletion
+   Task Fields: Description, Priority, Due Date
+
+Sorting and Filtering
+   Sorting Options: Name, Priority, Due Date
+   Filtering by Status: Active, Archived
+
+Progress Tracking
+   Progress Bar Integration
+   Automatic Archival of Completed Tasks
+
+User Interface Design
+   Layout and Navigation
+   Responsive Design Considerations
+
+Backend and Database Management
+   SQLite Database Configuration
+   Data Handling and Storage Optimisation
+
+Testing and User Feedback
+   Unit and Integration Testing
+   User Testing and Iterative Improvements
+
+Deployment and Maintenance
+   Hosting Setup
+   Ongoing Updates and Bug Fixes
