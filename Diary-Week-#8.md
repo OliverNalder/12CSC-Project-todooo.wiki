@@ -12,3 +12,5 @@ Today I did more work on the description, I worked on the button as well as addi
 ![image](https://github.com/user-attachments/assets/9885baba-a21a-4cad-9064-a933d3f2f1a3) 
 ![image](https://github.com/user-attachments/assets/516b9081-d69b-4b7a-b729-769c071ea79e)
 
+I am going the use a global variable with the sorting which saves it so if the user changes page then goes back to the to do list page, the order will still be correct.
+
