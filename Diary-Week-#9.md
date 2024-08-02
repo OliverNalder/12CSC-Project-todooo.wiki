@@ -14,4 +14,4 @@ For code, I added a text area box for my description when making the tasks and e
 ## Thursday
 I started off today by adding a feature where the task automatically closes itself when the progress bar is full, I then moved on to the css of multiple different sites and worked on their layouts. This started off with the sign up and login pages. I made the bars an even distance and changed the width and font size. I tweaked it till I got something that looked like this: 
 ![image](https://github.com/user-attachments/assets/7883dc68-1419-4bba-8f90-d2e088a4d19a)
-
+and this is the same as the login page
