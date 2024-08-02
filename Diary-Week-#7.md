@@ -25,3 +25,7 @@ Finally got signup page working.
 Added a line of code that creates a new database per user account that is made.
 I used the python library called os to move the database file that is create to a folder called user_db.
 I found out there was a bug with the account checker when there wasn't another account with the same name, so I decided to use a try and except indexerror block which seemed to make it work but am still looking for more bugs with it.
+
+
+## Friday:
+Today I started working on the Login page, I started off by copying and pasting all the code from the signup page which I could use here
