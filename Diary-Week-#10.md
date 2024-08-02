@@ -1,1 +1,5 @@
-.
+## Monday 1st
+I did a lot of work today, I started off by committing all the code that I did over the weekend, I then moved on to making an archive all and unarchive all button which does what it says it does. I then moved on to do some more formatting and then started working on the delete account function as well as adding priority and due date as one of the options for creating an account. When discussing the priority with my client, I showed him two options he could have used, either using a drop down menu or a slider bar similar to my progress bar; in the end he went with a drop down menu so I implemented this option.
+
+## Tuesday
+Today I managed to get delete account almost working but am still having just a few issues one of which is that when trying to delete an account, sometimes the function wouldn't work as the database
